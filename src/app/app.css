@@ -1,0 +1,45 @@
+/* Force secondary severity to use the Ok Chiller blue palette in both modes */
+:root {
+  --okc-secondary-base: #00aeef;
+  --okc-secondary-hover: #0093d1;
+  --okc-secondary-active: #0078b3;
+  --okc-secondary-text: #ffffff;
+  --okc-secondary-shadow: rgba(0, 174, 239, 0.32);
+}
+
+.app-dark {
+  --okc-secondary-base: #4dd6ff;
+  --okc-secondary-hover: #80e1ff;
+  --okc-secondary-active: #b3ecff;
+  --okc-secondary-text: #002759;
+  --okc-secondary-shadow: rgba(77, 214, 255, 0.3);
+}
+
+.p-button.p-button-secondary,
+.p-buttonset.p-button-secondary > .p-button,
+.p-splitbutton.p-button-secondary > .p-button {
+  background: var(--okc-secondary-base);
+  border-color: var(--okc-secondary-base);
+  color: var(--okc-secondary-text);
+  box-shadow: 0 2px 8px var(--okc-secondary-shadow);
+}
+
+.p-button.p-button-secondary:enabled:hover,
+.p-buttonset.p-button-secondary > .p-button:enabled:hover,
+.p-splitbutton.p-button-secondary > .p-button:enabled:hover {
+  background: var(--okc-secondary-hover);
+  border-color: var(--okc-secondary-hover);
+}
+
+.p-button.p-button-secondary:enabled:active,
+.p-buttonset.p-button-secondary > .p-button:enabled:active,
+.p-splitbutton.p-button-secondary > .p-button:enabled:active {
+  background: var(--okc-secondary-active);
+  border-color: var(--okc-secondary-active);
+}
+
+.p-button.p-button-secondary:focus-visible,
+.p-buttonset.p-button-secondary > .p-button:focus-visible,
+.p-splitbutton.p-button-secondary > .p-button:focus-visible {
+  box-shadow: 0 0 0 0.2rem var(--okc-secondary-shadow);
+}
